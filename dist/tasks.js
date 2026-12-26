@@ -32,7 +32,9 @@ anything = {};
 let some;
 some = "Text";
 let str;
-str = some;
+if (typeof (some) === "string") {
+    str = some;
+}
 // ============ Завдання 4 ============
 // Зробіть незмінний масив із суворо описаними типами. Масив для прикладу.
 // let person = ['Max', 21];

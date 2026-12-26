@@ -13,7 +13,7 @@ let userName: string = "Max";
 let toggle: boolean = true;
 let empty: null = null;
 let notInitialize: undefined = undefined;
-let callback = (a: number) => {
+let callback = (a: number): number => {
   return 100 + a;
 };
 
@@ -44,12 +44,14 @@ anything = {};
 
 // str = some;
 
-let some: any;
+let some: unknown;
 some = "Text";
 
 let str: string;
 
-str = some;
+if (typeof (some) === "string") {
+  str = some;
+}
 
 
 
@@ -116,7 +118,7 @@ isEnable = "enable";
 //   throw new Error("Error");
 // }
 
-function showMessage(message: any): void {
+function showMessage(message: string): void {
   console.log(message);
 }
 
@@ -126,7 +128,7 @@ function calc(num1: number, num2: number): number {
 
 calc(7, 5)
 
-function customError(): void {
+function customError(): never {
   throw new Error("Error");
 }
 
